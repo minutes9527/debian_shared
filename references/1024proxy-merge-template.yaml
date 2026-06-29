@@ -1,0 +1,19 @@
+prepend-proxies:
+  - name: "1024proxy住宅IP落地"
+    type: socks5
+    server: 127.0.0.1  # 后期修改：换成 1024proxy 给你的 IP
+    port: 1080         # 后期修改：换成 1024proxy 给你的端口
+    username: "user"   # 后期修改：换成 1024proxy 的账号
+    password: "pass"   # 后期修改：换成 1024proxy 的密码
+
+prepend-proxy-groups:
+  - name: "💼 跨境电商与AI专属(住宅IP)"
+    type: select
+    proxies:
+      - "1024proxy住宅IP落地"
+      - "DIRECT"
+
+prepend-rules:
+  - DOMAIN-SUFFIX,amazon.com,💼 跨境电商与AI专属(住宅IP)
+  - DOMAIN-SUFFIX,openai.com,💼 跨境电商与AI专属(住宅IP)
+  - DOMAIN-SUFFIX,chatgpt.com,💼 跨境电商与AI专属(住宅IP)

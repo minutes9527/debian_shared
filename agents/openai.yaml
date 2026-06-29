@@ -1,0 +1,4 @@
+interface:
+  display_name: "Debian Shared 通用版"
+  short_description: "通用 Debian VPS 装机与恢复流程"
+  default_prompt: "Use $debian-self-healing-ops-shared to guide safe Debian VPS bootstrap and recovery for a general user."
